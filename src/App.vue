@@ -1,4 +1,5 @@
 <template>
+  <div>
   <v-app>
     <v-app-bar
       app
@@ -41,12 +42,19 @@
       <router-view/>
     </v-main>
   </v-app>
+<vehicleList/>
+</div>
 </template>
 
 <script>
 
+import vehicleList from './components/vehicle.vue';
 export default {
+  
   name: 'App',
+  components: {
+    vehicleList
+    },
 
   data: () => ({
     //
