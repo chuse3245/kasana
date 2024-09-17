@@ -5,6 +5,7 @@ import LoginView from '@/views/LoginView.vue'
 import AboutView from '@/views/AboutView.vue'
 
 
+
 Vue.use(VueRouter)
 
 const routes = [
