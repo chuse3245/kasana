@@ -11,7 +11,7 @@ import AboutUs from './components/AboutUs.vue';
     name:"app",
     components:{
       AboutUs,
-    }
+    }  
 
     
   }
