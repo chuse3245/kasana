@@ -1,15 +1,14 @@
 <template>
-  <hello-world />
+  <HomeComponent />
 </template>
 
 <script>
-  import HelloWorld from '../components/HelloWorld'
+  import HomeComponent from '../components/HomeComponent.vue'
 
   export default {
     name: 'HomeView',
-
     components: {
-      HelloWorld,
+      HomeComponent,
     },
   }
 </script>

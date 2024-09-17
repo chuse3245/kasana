@@ -1,6 +1,6 @@
 <template>
   <v-app>
-    <v-app-bar
+    <!-- <v-app-bar
       app
       color="primary"
       dark
@@ -35,18 +35,25 @@
         <span class="mr-2">Latest Release</span>
         <v-icon>mdi-open-in-new</v-icon>
       </v-btn>
-    </v-app-bar>
-
+    </v-app-bar> -->
+      <HeaderComponent />      
     <v-main>
       <router-view/>
     </v-main>
+      <FooterComponent />
   </v-app>
 </template>
 
 <script>
+import HeaderComponent from './components/HeaderComponent.vue'
+import FooterComponent from './components/FooterComponent.vue'
 
 export default {
   name: 'App',
+  components:
+  { HeaderComponent,
+    FooterComponent,
+  },
 
   data: () => ({
     //
