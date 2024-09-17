@@ -1,8 +1,7 @@
-<<<<<<< HEAD
-=======
 import Vue from 'vue'
 import VueRouter from 'vue-router'
 import HomeView from '../views/HomeView.vue'
+import AboutUs from '@/components/AboutUs.vue'
 
 
 Vue.use(VueRouter)
@@ -14,12 +13,17 @@ const routes = [
     component: HomeView
   },
   {
+    path: '/AboutUs',
+    name: 'AboutUs',
+    component: AboutUs
+  },
+  {
     path: '/about',
     name: 'about',
     // route level code-splitting
     // this generates a separate chunk (about.[hash].js) for this route
     // which is lazy-loaded when the route is visited.
-    component: () => import(/* webpackChunkName: "about" */ '../views/AboutView.vue')
+    // component: () => import(/* webpackChunkName: "about" */ '../views/AboutView.vue')
   }
 ]
 
@@ -28,4 +32,3 @@ const router = new VueRouter({
 })
 
 export default router
->>>>>>> 98dd190c6142155651ebbcf4dca66042a3789815

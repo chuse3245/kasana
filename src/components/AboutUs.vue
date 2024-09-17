@@ -6,7 +6,7 @@
                 ABOUT US
             </h1>
 
-        </v-col>
+        </v-col>*
      </v-row> 
      <v-row>
         <v-col cols="12" class="bg" md="5.5">
@@ -37,7 +37,7 @@
             1.Customer satisfaction:we aim to exceed customer expectations by providing top-notch service and bulding long term relationship based on trust and integrity <br>
             2.safety first:Our goal is to ensure vehicle we service is safe and road ready.giving our customers peace of mind. <br>
             3.Quality service:we strive to maintain the highest standard of workmanship.
-         </p>
+         </p> 
      </v-col>
     </v-row>
     <v-row>

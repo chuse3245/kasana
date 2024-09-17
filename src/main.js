@@ -1,7 +1,7 @@
 import Vue from 'vue'
 import App from './App.vue'
 import router from './router'
-import 'font-awesome/css/font-awesome.css';
+import 'font-awesome/css/font-awesome.css'; 
 import vuetify from './plugins/vuetify'
 
 Vue.config.productionTip = false

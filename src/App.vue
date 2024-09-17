@@ -1,21 +1,4 @@
 <template>
-<<<<<<< HEAD
-  <div>
-<AboutUs/>
-  </div>
-</template>
-
-<script>
-import AboutUs from './components/AboutUs.vue';
-  export default {
-    name:"app",
-    components:{
-      AboutUs,
-    }  
-
-    
-  }
-=======
   <v-app>
     <!-- <v-app-bar
       app
@@ -62,8 +45,8 @@ import AboutUs from './components/AboutUs.vue';
 </template>
 
 <script>
-import HeaderComponent from './components/HeaderComponent.vue'
-import FooterComponent from './components/FooterComponent.vue'
+import HeaderComponent from '@/components/layouts/HeaderComponent.vue'
+import FooterComponent from '@/components/layouts/FooterComponent.vue'
 
 export default {
   name: 'App',
@@ -76,7 +59,6 @@ export default {
     //
   }),
 };
->>>>>>> 98dd190c6142155651ebbcf4dca66042a3789815
 </script>
 
 <style lang="scss" scoped>
