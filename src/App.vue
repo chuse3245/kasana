@@ -1,7 +1,7 @@
 <template>
   <div>
   <v-app>
-    <v-app-bar
+    <!-- <v-app-bar
       app
       color="primary"
       dark
@@ -36,17 +36,20 @@
         <span class="mr-2">Latest Release</span>
         <v-icon>mdi-open-in-new</v-icon>
       </v-btn>
-    </v-app-bar>
-
+    </v-app-bar> -->
+      <HeaderComponent />      
     <v-main>
       <router-view/>
     </v-main>
+      <FooterComponent />
   </v-app>
 <vehicleList/>
 </div>
 </template>
 
 <script>
+import HeaderComponent from './components/HeaderComponent.vue'
+import FooterComponent from './components/FooterComponent.vue'
 
 import vehicleList from './components/vehicle.vue';
 export default {
@@ -55,6 +58,10 @@ export default {
   components: {
     vehicleList
     },
+  components:
+  { HeaderComponent,
+    FooterComponent,
+  },
 
   data: () => ({
     //
