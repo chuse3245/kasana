@@ -48,8 +48,8 @@
 </template>
 
 <script>
-import HeaderComponent from './components/HeaderComponent.vue'
-import FooterComponent from './components/FooterComponent.vue'
+import HeaderComponent from '@/components/layouts/HeaderComponent.vue'
+import FooterComponent from '@/components/layouts/FooterComponent.vue'
 
 
 export default {
@@ -66,3 +66,7 @@ export default {
   }),
 };
 </script>
+
+<style lang="scss" scoped>
+
+</style>
