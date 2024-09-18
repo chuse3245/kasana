@@ -1,15 +1,16 @@
 <template>
 <div>
-  <vehicleList/>
+  <VehicleComponent/>
 </div>
 </template>
 
 <script>
-import vehicleList from './components/vehicle.vue';
+import VehicleComponent from '@/components/VehicleComponent.vue';
+
 export default {
 name: 'vehicleView',
 components: {
-    vehicleList,
+    VehicleComponent,
     },
 }
 </script>

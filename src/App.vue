@@ -43,7 +43,7 @@
     </v-main>
       <FooterComponent />
   </v-app>
-<vehicleList/>
+
 </div>
 </template>
 
@@ -51,13 +51,11 @@
 import HeaderComponent from './components/HeaderComponent.vue'
 import FooterComponent from './components/FooterComponent.vue'
 
-import vehicleList from './components/vehicle.vue';
+
 export default {
   
   name: 'App',
-  components: {
-    vehicleList
-    },
+  
   components:
   { HeaderComponent,
     FooterComponent,
