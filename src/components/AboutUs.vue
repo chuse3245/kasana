@@ -6,7 +6,7 @@
                 ABOUT US
             </h1>
 
-        </v-col>*
+        </v-col>
      </v-row> 
      <v-row>
         <v-col cols="12" class="bg" md="5.5">
