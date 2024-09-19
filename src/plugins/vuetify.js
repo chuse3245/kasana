@@ -7,8 +7,8 @@ export default new Vuetify({
     theme: {
         themes: {
           light: {
-            primary: '#000000;',
-            secondary: '#4efdec;',
+            primary: '#4efdec',
+            secondary: '#4efdec',
             accent: '#8c9eff',
             
           },

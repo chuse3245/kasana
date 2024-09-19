@@ -1,72 +1,43 @@
 
 <template>
-    <div class="contact">
-      
-  
-      <v-form class="form-container">
-      
+    <div class="pa-10">
+      <v-card class="pa-10" >
+        <h2>Register Here</h2>
+        <p class="text-center">Please Provide Your Personal Deatils To Get started</p>
+        <v-row>
+          <v-col cols="6">
        
-         
-          <h1 class="display-2 font-weight-bold mb-3">Register Here</h1>
-      <p class="subheading font-weight-regular">
-        Please Enter your Personal Details to get started
-      </p>
-        <v-row justify="center">
-          <v-col cols="12" md="6" class="my-1">
-            <v-text-field
-              outlined
-              label="Enter Your Full Name"
-              required
-            ></v-text-field>
+            <FormComponent />
           </v-col>
-        
-  
-        
-          <v-col cols="12" md="6" class="my-1">
-            <v-text-field
-              outlined
-              label="Enter Your Phone No"
-              required
-              type="tel"
-            ></v-text-field>
-          </v-col>
-    <v-col cols="6">
-      <v-img 
-      height="100vh"
-      :src="image "
-     
-      ></v-img>
+          <v-col cols="6">
+            <v-img 
+            class="rounded-lg"
+            height="85vh"
+            :src="image "
+            
+            ></v-img>
           </v-col>
         </v-row>
-  
+      </v-card>
     </div>
   </template>
   
   <script>
+import FormComponent from './layouts/FormComponent.vue';
   export default {
-    name: 'RegisterComponentView',
-  };
+  name: 'RegisterComponentView',
+  components: { FormComponent },
+    data(){
+  return{
+   image: require('@/assets/garage1.jpg'),
+  }
+  
+}
+  }
+
   </script>
   
   <style  scoped>
-  .contact {
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 1rem;
-    
-  }
-  
-  .form-container {
-    display: flex;
-    flex-direction: column;
-    padding: 60px;
-    
-  }
-  p,h1 {
-    text-align: center;
-  }
-  a{
-    text-decoration: none;
-  }
+ 
   </style>
   
