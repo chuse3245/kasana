@@ -51,18 +51,18 @@
      </v-col>
     </v-row> 
     </div>
-</template>
+</template>  
 
 <script>
     export default {
         name: "AboutUs",
     }
-</script>
+</script>  
 
 <style scoped>
 p{
     color:black;
-    text-align: center;
+    text-align: center;    
 }
 .bg{
     padding: 20px;
