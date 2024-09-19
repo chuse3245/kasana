@@ -1,5 +1,6 @@
 <template>
   <HomeComponent />
+  <div></div>
 </template>
 
 <script>
