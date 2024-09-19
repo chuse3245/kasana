@@ -5,7 +5,8 @@
   
       <v-form class="form-container">
       
-        <v-card ><v-container outlined>
+       
+         
           <h1 class="display-2 font-weight-bold mb-3">Register Here</h1>
       <p class="subheading font-weight-regular">
         Please Enter your Personal Details to get started
@@ -29,71 +30,15 @@
               type="tel"
             ></v-text-field>
           </v-col>
-        </v-row>
-  
-        <v-row justify="center">
-          <v-col cols="12" md="6" class="my-1">
-            <v-text-field
-              outlined
-              label="Enter Your Email"
-              required
-              type="email"
-            ></v-text-field>
-          </v-col>
-       
-  
-       
-          <v-col cols="12" md="6" class="my-1">
-            <v-text-field
-              outlined
-              label="Enter Your Car's Name"
-              required
-            ></v-text-field>
+    <v-col cols="6">
+      <v-img 
+      height="100vh"
+      :src="image "
+     
+      ></v-img>
           </v-col>
         </v-row>
   
-        <v-row justify="center">
-          <v-col cols="12" md="6" class="my-1">
-            <v-text-field
-              outlined
-              label="Enter Your Car's Plate No"
-              required
-            ></v-text-field>
-          </v-col>
-        
-  
-      
-          <v-col cols="12" md="6" class="my-1">
-            <v-text-field
-              outlined
-              label="Enter Password"
-              required
-              type="password"
-            ></v-text-field>
-          </v-col>
-        </v-row>
-  
-        <v-row justify="center">
-          <v-col cols="12" md="6" class="my-1">
-            <v-text-field
-              outlined
-              label="Confirm Password"
-              required
-              type="password"
-            ></v-text-field>
-          </v-col>
-        </v-row>
-        <p>Have An Account? <RouterLink to="/register">Login</RouterLink></p>
-  
-        <v-row justify="center">
-         
-            <v-btn  color="#4efdec" class="my-4">Register</v-btn>
-         
-        
-        </v-row>
-      </v-container>
-      </v-card>
-      </v-form>
     </div>
   </template>
   
