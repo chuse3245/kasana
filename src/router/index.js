@@ -1,7 +1,7 @@
 import Vue from 'vue'
 import VueRouter from 'vue-router'
 import HomeView from '../views/HomeView.vue'
-import AboutUs from '@/components/AboutUs.vue'
+import AboutView from '@/views/AboutView.vue'
 import RegisterView from '@/views/RegisterView.vue'
 
 
@@ -16,7 +16,7 @@ const routes = [
   {
     path: '/AboutUs',
     name: 'AboutUs',
-    component: AboutUs
+    component: AboutView
   },
   {
     path: '/register',
