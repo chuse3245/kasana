@@ -40,6 +40,7 @@
     <v-main>
       <router-view/>
     </v-main>
+      <FooterComponent />
   </v-app>
 </template>
 
