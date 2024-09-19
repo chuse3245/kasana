@@ -2,11 +2,14 @@
 <template>
     <div class="pa-10">
       <v-card class="pa-10" >
-        <h2>Register Here</h2>
-        <p class="text-center">Please Provide Your Personal Deatils To Get started</p>
+       
         <v-row>
           <v-col cols="6">
-       
+            <div>
+          <h2>Register Here</h2>
+          <p >Please Provide Your Personal Details To Get started</p>
+        </div> 
+
             <FormComponent />
           </v-col>
           <v-col cols="6">

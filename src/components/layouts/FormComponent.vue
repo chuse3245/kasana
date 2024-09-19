@@ -1,8 +1,10 @@
 <template>
     <form>
-      
-      <v-text-field
+      <v-row>
+        <v-col>
+          <v-text-field
         v-model="name"
+          
         :error-messages="nameErrors"
         outlined
 
@@ -10,14 +12,20 @@
         required
 
       ></v-text-field>
-      <v-text-field
+        </v-col>
+        <v-col>
+          <v-text-field
         v-model="phone"
         outlined
+        
         :error-messages="emailErrors"
         label="Phone No"
         required
 
       ></v-text-field>
+        </v-col>
+      </v-row> 
+
       <v-text-field
         v-model="email"
         outlined
@@ -42,7 +50,11 @@
         required
 
       ></v-text-field>
-      <v-text-field
+      
+    <v-row>
+   
+        <v-col cols="6">
+          <v-text-field
         v-model="password"
         outlined
         :error-messages="emailErrors"
@@ -50,7 +62,9 @@
         required
 
       ></v-text-field>
-      <v-text-field
+        </v-col>
+        <v-col cols="6" >
+          <v-text-field
         v-model="pasword"
         outlined
         :error-messages="emailErrors"
@@ -58,6 +72,10 @@
         required
 
       ></v-text-field>
+        </v-col>
+      </v-row>
+    
+     
 
 
      
