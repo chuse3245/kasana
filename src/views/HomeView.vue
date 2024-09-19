@@ -1,6 +1,7 @@
 <template>
-  <HomeComponent />
-  <div></div>
+  <div>
+    <HomeComponent />
+  </div>
 </template>
 
 <script>
