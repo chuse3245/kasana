@@ -1,8 +1,8 @@
 <template>
   <div>
-    <h1>Garage Vehicle List</h1>
+    
     <main>
-      <h2>Vehicle List</h2>
+      <h1>Garage Vehicle List</h1>
       <table>
         <thead>
           <tr>
