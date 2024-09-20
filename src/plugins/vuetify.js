@@ -17,8 +17,8 @@ export default new Vuetify({
   breakpoint: {
     thresholds: {
       xs: 340,
-      sm: 540,
-      md: 800,
+      sm: 680,
+      md: 920,
       lg: 1280,
     },
 
