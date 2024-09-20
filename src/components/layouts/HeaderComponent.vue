@@ -5,13 +5,14 @@
       <v-toolbar-title>KASANA AUTO GARAGE</v-toolbar-title>
     </v-app-bar>
 
-    <v-navigation-drawer v-model="drawer" absolute temporary>
+    <v-navigation-drawer height="100vh" class="mt-16" v-model="drawer" absolute temporary>
       <v-list nav dense>
-        <v-list-item-group
-          v-model="group"
-          active-class="deep-purple--text text--accent-4"
-        >
-          <v-list-item v-for="(item, index) in details" :key="index">
+        <v-list-item-group v-model="group" active-class="deep-purple--text text--accent-4">
+          <v-list-item
+            v-for="(item, index) in details"
+            :key="index"
+            @click="navigateTo(item.routeName)"
+          >
             <v-list-item-icon>
               <v-icon>{{ item.icon }}</v-icon>
             </v-list-item-icon>
@@ -40,6 +41,16 @@ export default {
         { name: 'Register', routeName: 'register', icon: 'mdi-account-plus' }
       ]
     };
+  },
+  methods: {
+    navigateTo(routeName) {
+      if (this.$route.name !== routeName) {
+        this.drawer = false;
+        this.$router.push({ name: routeName });
+      } else {
+        this.drawer = false; // Close the drawer if already on the route
+      }
+    }
   }
 };
 </script>

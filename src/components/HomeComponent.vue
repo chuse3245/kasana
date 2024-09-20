@@ -1,20 +1,22 @@
 <template>
   <div>
     <div class="py-16 ">
-      <v-row class="mx-10">
+      <v-container>
+        <v-row>
         <v-col
           v-for="(card, id) in cards"
           :key="id"
-          cols="12" md="6" lg="4"
+          :cols="$vuetify.breakpoint.mobile ? 12 : 4" 
         >
-          <v-card height="200px" class=" pa-5 rounded-xxl" elevation="5">
+          <v-card height="200px" class="pa-5 " :class="card.style" elevation="5">
             <v-icon large color="success">{{ card.icon }}</v-icon>
-            <!-- <span class="icon" v-html="card.icon"></span> -->
-            <h3 class="py-2 primary--text" >{{ card.header }}</h3>
+            <h3 class="py-2 " >{{ card.header }}</h3>
             <p>{{ card.text }}</p>
           </v-card>
         </v-col>
       </v-row>
+      </v-container>
+      
     </div>
   </div>
 </template>
@@ -29,12 +31,12 @@ export default {
         {
           icon: 'mdi-calendar',
           header: 'Efficient Appointment Scheduling',
-          text: 'Allow customers to easily book appointments online, minimizing waiting times and improving scheduling accuracy.'
+          text: 'Allow customers to easily book appointments online, minimizing waiting times and improving scheduling accuracy.',
         },
         {
           icon: 'mdi-notebook',
           header: 'Service History Tracking',
-          text: 'Maintain detailed records of service history for each vehicle to facilitate future maintenance.'
+          text: 'Maintain detailed records of service history for each vehicle to facilitate future maintenance.',
         },
         {
           icon: 'mdi-tools',
