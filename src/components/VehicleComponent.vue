@@ -4,10 +4,7 @@
       <main>
         <h1>Garage Vehicle List</h1>
         <!-- <h2>Vehicle List</h2> -->
-        <v-simple-table
-    
-    
-  >
+        <v-simple-table  >
           <thead>
             <tr>
               <th>License Plate</th>
@@ -24,90 +21,51 @@
           </div>
   
           <tbody>
-            <tr v-for="(vehicle, index) in vehicles" :key="index">
+            <tr v-for="vehicle in vehicles" :key=" vehicle.vehicleID">
               <td>{{ vehicle.licensePlate }}</td>
-              <td>{{ vehicle.model }}</td>
-              <td>{{ vehicle.make }}</td>
-              <td>{{ vehicle.year }}</td>
+              <td>{{ vehicle.Model }}</td>
+              <td>{{ vehicle.Make }}</td>
+              <td>{{ vehicle.Year }}</td>
               <td>
-                <span
-                  :style="vehicle.status === 'Serviced'  ? servicedStyle : pendingStyle"
-                  @click="handleStatusClick(vehicle.status)"
-                >
-                  {{ vehicle.status }}
-                </span>
+  <span onclick="alert('Successfully served')" style="background-color: #4efdec; color: black; padding: 5px 10px; border-radius: 4px; cursor: pointer; margin-left: 10px;">
+    Serviced
+  </span>
               </td>
             </tr>
           </tbody>
         </v-simple-table>
       </main>
     </div>
-  </template>
+ 
+</template>
   
   <script>
-  // import axios from 'axios';
+   import axios from 'axios';
   export default {
     
     name: 'VehicleComponent',
     data() {
       return {
         errorMessage: '',
-        vehicles: [
-          { licensePlate: 'T200 SAS', model: 'HARRIER', make: 'TOYOTA', year: 2009, status: 'Pending' },
-          { licensePlate: 'T200 SAS', model: 'HARRIER', make: 'TOYOTA', year: 2009, status: 'Serviced' },
-          { licensePlate: 'T200 SAS', model: 'HARRIER', make: 'TOYOTA', year: 2009, status: 'Serviced' },
-          { licensePlate: 'T200 SAS', model: 'HARRIER', make: 'TOYOTA', year: 2009, status: 'Pending' },
-          { licensePlate: 'T200 SAS', model: 'HARRIER', make: 'TOYOTA', year: 2009, status: 'Serviced' },
-          { licensePlate: 'T200 SAS', model: 'HARRIER', make: 'TOYOTA', year: 2009, status: 'Serviced' },
-          { licensePlate: 'T200 SAS', model: 'HARRIER', make: 'TOYOTA', year: 2009, status: 'Pending' },
-          { licensePlate: 'T200 SAS', model: 'HARRIER', make: 'TOYOTA', year: 2009, status: 'Serviced' },
-          { licensePlate: 'T200 SAS', model: 'HARRIER', make: 'TOYOTA', year: 2009, status: 'Serviced' }
-        ],
+        vehicles: [],
       };
     },
     created() {
     this.fetchVehicles(); // Fetch vehicle data when the component is created
   },
     methods: {
-    //   async fetchVehicles() {
-    //   try {
-    //     const response = await axios.get('http://localhost:5000/Vehicle'); // Adjust to your backend endpoint
-    //     this.vehicles = response.data; // Store data in vehicles array
-    //   } catch (error) {
-    //     this.errorMessage = 'Failed to load vehicle data'; // Handle error
-    //     console.error(error);
-    //   }
-    // },
-
-
-      handleStatusClick(status) {
-        if (status === 'Pending') {
-          alert('Unsuccessful served');
-        } else if (status === 'Serviced') {
-          alert('Successful served');
-        }
+      async fetchVehicles() {
+      try {
+        const response = await axios.get('http://localhost:5000/Vehicle'); // Adjust to your backend endpoint
+        this.vehicles = response.data; // Store data in vehicles array
+      } catch (error) {
+        this.errorMessage = 'Failed to load vehicle data'; // Handle error
+        console.error(error);
       }
     },
-    computed: {
-      servicedStyle() {
-        return {
-          backgroundColor: '#4efdec',
-          color: 'black',
-          padding: '5px 10px',
-          borderRadius: '4px',
-          cursor: 'pointer',
-        };
-      },
-      pendingStyle() {
-        return {
-          backgroundColor: 'black',
-          color: 'white',
-          padding: '5px 10px',
-          borderRadius: '4px',
-          cursor: 'pointer',
-        };
-      }
-    }
+
+    },
+   
   };
   </script>
   
