@@ -5,13 +5,12 @@
             <h1 class="text-center">
                 ABOUT US
             </h1>
-
         </v-col>
      </v-row> 
      <v-row>
         <v-col cols="12" class="bg" md="5.5">
-            <h2 class=" text-center">Our Vision</h2>
-            <P>
+            <h2 class= " text-center">Our Vision</h2>
+            <P>     
                 Kasana Auto Gerage Limited's core values comprise of integrity,
             costomer satisfaction,quality and safety.These values outline 
             the essential elements that govern smooth operation of the 
@@ -55,7 +54,7 @@
 
 <script>
     export default {
-        name: "AboutUs",
+        name: "AboutUs", 
     }
 </script>  
 
@@ -81,7 +80,7 @@ p{
 }
 .bggg{
     padding: 20px;
-    margin: 10px;
+    margin: 10px;     
     text-align: center;   
     background-color: #4efdec;
     border-radius: 50px;
