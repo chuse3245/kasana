@@ -1,9 +1,9 @@
 import Vue from 'vue'
 import VueRouter from 'vue-router'
 import HomeView from '../views/HomeView.vue'
-import AboutView from '@/views/AboutView.vue'
-import RegisterView from '@/views/RegisterView.vue'
-import LoginView from '@/views/LoginView.vue'
+// import { component } from 'vue/types/umd'
+import VehicleView from '@/views/vehicleView.vue'
+import AboutUs from '@/components/AboutUs.vue'
 
 
 Vue.use(VueRouter)
@@ -16,18 +16,22 @@ const routes = [
   },
   {
     path: '/AboutUs',
-    name: 'AboutUs',
-    component: AboutView
-  },
+    name: 'aboutUs',
+    component: AboutUs
+   },
+  // {
+  //   path: '/about',
+  //   name: 'about',
+  //   // route level code-splitting
+  //   // this generates a separate chunk (about.[hash].js) for this route
+  //   // which is lazy-loaded when the route is visited.
+  //   component: () => import(/* webpackChunkName: "about" */ '../views/AboutView.vue')
+  // },
   {
-    path: '/register',
-    name: 'Register',
-    component: RegisterView
-  },
-  {
-    path: '/login',
-    name: 'Login',
-    component: LoginView
+    path: '/vehicle',
+    name: 'vehicleList',
+    component: VehicleView
+    // component: () => import(/* webpackChunkName: "about" */ '../views/AboutView.vue')
   }
 ]
 
