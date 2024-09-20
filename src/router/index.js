@@ -15,8 +15,8 @@ const routes = [
     component: HomeView
   },
   {
-    path: '/AboutUs',
-    name: 'AboutUs',
+    path: '/about',
+    name: 'About us',
     component: AboutView
   },
   {
