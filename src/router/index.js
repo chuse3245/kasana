@@ -2,9 +2,9 @@ import Vue from 'vue'
 import VueRouter from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 import VehicleView from '@/views/vehicleView.vue'
-import AboutUs from '@/components/AboutUs.vue'
-import Register from '@/views/RegisterView.vue'
-import Login from '@/views/LoginView.vue'
+import LoginView from '@/views/LoginView.vue'
+import RegisterView from '@/views/RegisterView.vue'
+import AboutView from '@/views/AboutView.vue'
 
 
 
@@ -17,25 +17,26 @@ const routes = [
     component: HomeView
   },
   {
-    path: '/aboutUs',
-    name: 'aboutUs',
-    component: AboutUs
+    path: '/about',
+    name: 'About us',
+    component: AboutView
   },
   {
     path: '/register',
-    name: 'register',
-    component: Register
+    name: 'Register',
+    component: RegisterView
   },
   {
     path: '/login',
-    name: 'login',
-    component:Login
+    name: 'Login',
+    component: LoginView
   },
   {
-    path: '/vehicle',
-    name: 'vehicleList',
+    path: '/vehicle-list',
+    name: 'Vehicle List',
     component: VehicleView
-  }
+  },
+
 ]
 
 const router = new VueRouter({
