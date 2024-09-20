@@ -1,9 +1,13 @@
 <template>
+ 
   <HomeComponent />
+
+
 </template>
 
 <script>
-  import HomeComponent from '../components/HomeComponent.vue'
+  import HomeComponent from '../components/HomeComponent.vue';
+
 
   export default {
     name: 'HomeView',
