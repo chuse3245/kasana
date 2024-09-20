@@ -4,23 +4,23 @@ import Vuetify from 'vuetify/lib/framework';
 Vue.use(Vuetify);
 
 export default new Vuetify({
-    
-    theme: {
-        themes: {
-          light: {
-            primary: '#3f51b5',
-            secondary: '#b0bec5',
-            accent: '#8c9eff',
-            error: '#b71c1c',
-          },
-        },
+  theme: {
+    themes: {
+      light: {
+        primary: '#4efdec',
+        secondary: '#4efdec',
+        accent: '#8c9eff',
+        
+      },
+    },
   },
   breakpoint: {
     thresholds: {
       xs: 340,
-      sm: 540,
-      md: 800,
+      sm: 680,
+      md: 920,
       lg: 1280,
     },
+
   },
 });

@@ -1,4 +1,5 @@
 <template>
+  <div>
   <v-app>
       <HeaderComponent />      
     <v-main>
@@ -6,14 +7,19 @@
     </v-main>
       <FooterComponent />
   </v-app>
+
+</div>
 </template>
 
 <script>
 import HeaderComponent from '@/components/layouts/HeaderComponent.vue'
 import FooterComponent from '@/components/layouts/FooterComponent.vue'
 
+
 export default {
+  
   name: 'App',
+  
   components:
   { HeaderComponent,
     FooterComponent,

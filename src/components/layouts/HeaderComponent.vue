@@ -38,7 +38,8 @@ export default {
         { name: 'Customers', routeName: 'customers', icon: 'mdi-account' },
         { name: 'About Us', routeName: 'aboutUs', icon: 'mdi-information' },
         { name: 'Contact Us', routeName: 'contactUs', icon: 'mdi-phone' },
-        { name: 'Register', routeName: 'register', icon: 'mdi-account-plus' }
+        { name: 'Register', routeName: 'register', icon: 'mdi-account-plus' },
+        { name: 'Login' , routeName: 'login', icon: 'mdi-login'}
       ]
     };
   },
